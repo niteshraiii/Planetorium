@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebGLFluid (IIFE)</title>
+  </head>
+
+  <body>
+    <canvas style="width: 100vw; height: 100vh; background: rgb(0, 0, 0)" />
+    <script src="./dist/webgl-fluid.umd.js"></script>
+    <script>
+      WebGLFluid(document.querySelector('canvas'), {
+        SPLAT_COLOR: { r: 0.05, g: 0.025, b: 0.1 },
+        BLOOM_INTENSITY: 0.2,
+        BLOOM_THRESHOLD: 0.75,
+        SUNRAYS_WEIGHT: 0.35,
+      })
+    </script>
+  </body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Galactic Black Hole Simulation</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="ui-overlay">
+    <div id="info">
+      Galactic Black Hole<br>
+      <span>Click core or button for Disk Echo. Drag to rotate.</span>
+    </div>
+
+    <div id="panel-row">
+      <div id="theme-changer" class="ui-panel">
+        <h4>Color Theme</h4>
+        <div id="theme-buttons">
+          <button class="theme-button active" data-theme="inferno" type="button">Inferno</button>
+          <button class="theme-button" data-theme="ruby" type="button">Ruby</button>
+          <button class="theme-button" data-theme="plasma" type="button">Plasma</button>
+          <button class="theme-button" data-theme="void" type="button">Void</button>
+        </div>
+      </div>
+
+      <div id="controls" class="ui-panel">
+        <div id="autoRotateToggle" class="control-item" title="Toggle automatic rotation"></div>
+        <div id="triggerEffectButton" class="control-item" title="Trigger Disk Echo"></div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./script.js"></script>
+</body>
+</html>
